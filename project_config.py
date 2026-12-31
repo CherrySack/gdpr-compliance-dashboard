@@ -20,3 +20,9 @@ PROJECTS = {
     58: project("GDPR Compliance Management Dashboard", "Track user-defined privacy obligations and review progress.",
                 [field("reference", "Obligation reference"), field("purpose", "Processing purpose"), DATE, STATUS], "completion"),
 }
+
+# Additional workflow fields
+PROJECTS[58]["fields"].extend([
+    field('evidence', 'Evidence reference', 'text', (), ''),
+    field('reviewer', 'Reviewer', 'text', (), ''),
+])
